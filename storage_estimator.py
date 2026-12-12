@@ -9,7 +9,7 @@ total_mb = file_count * average_size_mb
 #calculating total file size in gigabytes
 total_gb = total_mb / 1024
 #calculating total file size in megabiots
-total_megabits = total_mb * 8
+total_megabits = total_mb * 9
 #calculating total file transfer time in seconds
 transfer_seconds = total_megabits / upload_speed_mbps
 #calculating total file transfer time in minutes
