@@ -25,3 +25,5 @@ print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
 print("Total storage required by backups(MB):", backup_storage_mb)
 print("Total storage required by backups(GB):", backup_storage_gb)
+combined_total_gb = total_gb + backup_storage_gb
+print("Combined total storage including backups (GB):", combined_total_gb)
